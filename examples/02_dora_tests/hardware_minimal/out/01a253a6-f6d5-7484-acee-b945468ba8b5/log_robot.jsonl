@@ -1,0 +1,8 @@
+{"ts":"2026-12-08T03:16:26.049Z","level":"stdout","node":"robot","stream":"stdout","msg":"发生异常: 接收数据超时","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:26.049Z","level":"stdout","node":"robot","stream":"stdout","msg":"发生异常: [Errno 9] Bad file descriptor","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:26.050Z","level":"stdout","node":"robot","stream":"stdout","msg":"发生异常: [Errno 9] Bad file descriptor","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:26.074Z","level":"stdout","node":"robot","stream":"stdout","msg":"发生异常: 'NoneType' object has no attribute 'send'","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:26.074Z","level":"stdout","node":"robot","stream":"stdout","msg":"{","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:26.074Z","level":"stdout","node":"robot","stream":"stdout","msg":"  \"ok\": false,","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:26.074Z","level":"stdout","node":"robot","stream":"stdout","msg":"  \"error\": \"DriverError: HRIF_ReadActPos failed (ret=39503, len=0)\"","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:26.074Z","level":"stdout","node":"robot","stream":"stdout","msg":"}","target":null,"fields":null}

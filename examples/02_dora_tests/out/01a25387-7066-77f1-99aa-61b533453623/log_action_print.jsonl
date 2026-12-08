@@ -1,0 +1,1 @@
+{"ts":"2026-12-08T02:41:55.494Z","level":"stdout","node":"action_print","stream":"stdout","msg":"action_result 1: {\"ok\": true, \"action\": 1, \"target_deg\": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], \"after_deg\": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372]}","target":null,"fields":null}

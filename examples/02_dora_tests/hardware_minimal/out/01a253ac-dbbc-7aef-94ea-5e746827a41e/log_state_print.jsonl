@@ -1,0 +1,4 @@
+{"ts":"2026-12-08T03:22:47.948Z","level":"stdout","node":"state_print","stream":"stdout","msg":"joint_state 1: [1.9107, -0.7445, 1.0109, -2.033, -1.6414, 2.5023]","target":null,"fields":null}
+{"ts":"2026-12-08T03:22:47.951Z","level":"stdout","node":"state_print","stream":"stdout","msg":"joint_state 2: [1.9107, -0.7445, 1.0109, -2.033, -1.6414, 2.5023]","target":null,"fields":null}
+{"ts":"2026-12-08T03:22:47.953Z","level":"stdout","node":"state_print","stream":"stdout","msg":"joint_state 3: [1.9107, -0.7445, 1.0109, -2.033, -1.6414, 2.5023]","target":null,"fields":null}
+{"ts":"2026-12-08T03:22:55.101Z","level":"stdout","node":"state_print","stream":"stdout","msg":"state_print: received 338 joint_state frames","target":null,"fields":null}

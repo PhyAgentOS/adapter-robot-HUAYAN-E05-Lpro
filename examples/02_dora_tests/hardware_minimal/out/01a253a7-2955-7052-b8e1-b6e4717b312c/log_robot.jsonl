@@ -1,0 +1,4 @@
+{"ts":"2026-12-08T03:16:38.957Z","level":"stdout","node":"robot","stream":"stdout","msg":"发生异常: 接收数据超时","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:38.957Z","level":"stdout","node":"robot","stream":"stdout","msg":"发生异常: [Errno 9] Bad file descriptor","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:38.957Z","level":"stdout","node":"robot","stream":"stdout","msg":"发生异常: 'NoneType' object has no attribute 'send'","target":null,"fields":null}
+{"ts":"2026-12-08T03:16:38.979Z","level":"stdout","node":"robot","stream":"stdout","msg":"huayan_e05_lpro node: 0 joint_state frames, 0 commands (fake=False)","target":null,"fields":null}

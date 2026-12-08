@@ -1,0 +1,3 @@
+# Recording variant of dataflow.test_action_source.yaml — NOT validated.
+# Add a video_writer node fed by the camera/image nodes once MJCF + cameras exist.
+nodes: []

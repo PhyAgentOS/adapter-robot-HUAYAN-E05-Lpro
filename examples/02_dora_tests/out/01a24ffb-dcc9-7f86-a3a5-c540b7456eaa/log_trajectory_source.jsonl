@@ -1,0 +1,12 @@
+{"ts":"2026-12-07T10:10:36.416Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"Traceback (most recent call last):","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"  File \"/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/trajectory_source_node.py\", line 35, in <module>","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"    raise SystemExit(main())","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"                     ~~~~^^","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"  File \"/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/trajectory_source_node.py\", line 29, in main","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"    node.send_output(\"trajectory\", pa.array(delta, type=pa.float64()))","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"                                   ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"  File \"pyarrow/array.pxi\", line 424, in pyarrow.lib.array","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"  File \"pyarrow/array.pxi\", line 52, in pyarrow.lib._sequence_to_array","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"  File \"pyarrow/error.pxi\", line 155, in pyarrow.lib.pyarrow_internal_check_status","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"  File \"pyarrow/error.pxi\", line 89, in pyarrow.lib.check_status","target":null,"fields":null}
+{"ts":"2026-12-07T10:10:36.418Z","level":"stdout","node":"trajectory_source","stream":"stderr","msg":"TypeError: 'float' object is not iterable","target":null,"fields":null}

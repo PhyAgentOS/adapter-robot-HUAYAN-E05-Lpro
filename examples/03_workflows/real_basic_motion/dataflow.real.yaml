@@ -1,0 +1,25 @@
+# Real-machine Forge workflow: 18-point +/-5 deg sweep via the standard robot node.
+#   DORA_PYTHON=<python with dora-rs + forge-msgs> \
+#   HUAYAN_SDK_PATH=/path/to/HuayanRobot HUAYAN_IP=192.168.156.2 \
+#     dora1 run examples/03_workflows/real_basic_motion/dataflow.real.yaml --stop-after 45
+nodes:
+  - id: robot
+    path: ../../02_dora_tests/node_python.sh
+    args: -m robots_huayan_e05_lpro.main run
+    inputs:
+      tick: dora/timer/millis/20
+      command: sweep_command_source/command
+    outputs: [joint_state]
+
+  - id: sweep_command_source
+    path: ../../02_dora_tests/node_python.sh
+    args: sweep_command_source.py
+    inputs:
+      tick: dora/timer/millis/2000
+    outputs: [command]
+
+  - id: state_print
+    path: ../../02_dora_tests/node_python.sh
+    args: state_print.py
+    inputs:
+      joint_state: robot/joint_state

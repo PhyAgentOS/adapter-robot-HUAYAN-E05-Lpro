@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robots-huayan-e05-lpro"
+version = "0.1.0"
+description = "PhyAgentOS / Forge robot adapter for the HUAYAN (华沿) E05-Lpro 6-axis collaborative arm."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6.0", "forge-msgs>=2.2,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+sim = ["mujoco>=3.0"]
+
+[project.scripts]
+robot-huayan-e05-lpro = "robots_huayan_e05_lpro.main:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

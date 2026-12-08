@@ -1,0 +1,23 @@
+# Dora 1.x simulation workflow: action source -> MuJoCo robot -> state print.
+#   DORA_PYTHON=<python-with-dora-rs> dora1 run examples/03_workflows/sim_basic_motion/dataflow.sim.yaml --stop-after 42
+nodes:
+  - id: test_action_source
+    path: ../../02_dora_tests/node_python.sh
+    args: ../../02_dora_tests/sweep_action_node.py
+    inputs:
+      tick: dora/timer/millis/2000
+    outputs: [action]
+
+  - id: mujoco
+    path: ../../02_dora_tests/node_python.sh
+    args: mujoco_node.py
+    inputs:
+      tick: dora/timer/millis/20
+      action: test_action_source/action
+    outputs: [proprio_state]
+
+  - id: state_print
+    path: ../../02_dora_tests/node_python.sh
+    args: ../../02_dora_tests/state_print.py
+    inputs:
+      proprio_state: mujoco/proprio_state

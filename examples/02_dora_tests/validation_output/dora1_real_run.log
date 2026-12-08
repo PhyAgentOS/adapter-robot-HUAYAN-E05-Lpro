@@ -1,0 +1,27 @@
+huayan_state: DEBUG    building node
+state_print: DEBUG    building node
+18:04:24 DEBUG  huayan_state: daemon::spawner spawning node
+18:04:24 DEBUG  state_print: daemon::spawner spawning node
+
+18:04:24 INFO   [dora]: dora daemon finished building nodes, spawning...
+
+18:04:24 INFO   huayan_state: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:04:24 DEBUG  huayan_state: spawner spawned node with pid 54
+18:04:24 INFO   state_print: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:04:24 DEBUG  state_print: spawner spawned node with pid 55
+18:04:24 INFO   huayan_state: daemon node is ready
+18:04:24 INFO   state_print: daemon node is ready
+18:04:24 INFO   [dora]: daemon all nodes are ready, starting dataflow
+18:04:24 stdout state_print: frame 1: [1.9106293854507126, -0.7443131128055018, 1.0106678099523563, -2.032994419308035, -1.641429801623107, 2.5023134551693103]
+18:04:24 stdout state_print: frame 2: [1.9106293854507126, -0.7443131128055018, 1.0106678099523563, -2.032994419308035, -1.641429801623107, 2.5023134551693103]
+18:04:24 stdout state_print: frame 3: [1.9106293854507126, -0.7443131128055018, 1.0106678099523563, -2.032994419308035, -1.641429801623107, 2.5023134551693103]
+2026-12-07T10:04:30.006946Z  INFO dora_daemon: stop-after timeout reached (6s) -> stopping dataflow
+2026-12-07T10:04:30.006991Z  INFO run_inner: dora_daemon: stopping after 6s as requested health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a24ff6-3046-7ea3-bad4-1d62a27d98c1 }
+18:04:30 stdout state_print: state_print: received 28 frames
+18:04:30 stdout huayan_state: huayan_state_node: sent 28 frames (fake=False)
+18:04:30 DEBUG  state_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:04:30 INFO   state_print: daemon state_print finished successfully
+18:04:30 DEBUG  huayan_state: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:04:30 INFO   huayan_state: daemon huayan_state finished successfully
+18:04:30 INFO   [dora]: daemon dataflow finished on machine `01a24ff6-3046-7ea3-bad4-1d62a27d98c1`
+2026-12-07T10:04:30.048740Z  INFO run_inner: dora_daemon: exiting daemon because all required dataflows are finished health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a24ff6-3046-7ea3-bad4-1d62a27d98c1 }

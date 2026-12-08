@@ -1,0 +1,12 @@
+# VR 遥操参数模板（第 13、14 项用；当前未接 VR，保留配置位）
+enabled: false
+device: quest3
+mapping:
+  rotation: identity          # 待标定
+  scale: 1.0                  # 待标定
+  t_ee: [0.0, 0.0, 0.0]       # tool0 / tcp 等价位姿，来源见 docs/mdh.md
+safety:
+  max_linear_m_s: 0.05
+  max_angular_rad_s: 0.2
+  workspace_min_m: [0.0, 0.0, 0.0]
+  workspace_max_m: [0.0, 0.0, 0.0]

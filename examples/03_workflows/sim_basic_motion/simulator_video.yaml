@@ -1,0 +1,6 @@
+# Video capture parameters for the simulated sweep.
+width: 1280
+height: 720
+fps: 30
+camera: overview
+output: recordings/sim/<date>_sim_safe_sweep/overview.mp4

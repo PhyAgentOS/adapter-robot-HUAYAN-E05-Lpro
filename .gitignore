@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Real machine configuration / secrets
+config/robot.local.yaml
+config/cameras.local.yaml
+config/vr.local.yaml
+config/calibration/*.yaml
+!config/calibration/README.md
+
+# Vendor originals are never committed (license + size)
+third_party/
+assets/urdf/*.urdf
+assets/urdf/*.xacro
+assets/meshes/*.STL
+assets/meshes/*.stl
+assets/meshes/**/*.STL
+assets/meshes/**/*.stl
+assets/meshes/*.obj
+assets/meshes/*.png
+
+# Recordings and large validation artefacts
+recordings/**/*.mp4
+validation_output/*.mp4
+validation_output/*.bag
+validation_output/*.mcap
+
+# Driver logs can contain controller addresses
+**/driver.jsonl
+
+# Local tooling
+.uv/
+uv.lock.bak

@@ -1,0 +1,34 @@
+# 驱动配置模板 — 不含真实 IP / 序列号 / 密码。
+# 真机配置请复制为 config/robot.local.yaml（已 gitignore），或通过环境变量覆盖：
+#   HUAYAN_IP / HUAYAN_PORT / HUAYAN_BOX_ID / HUAYAN_RBT_ID / HUAYAN_TCP / HUAYAN_UCS / HUAYAN_SDK_PATH
+robot_name: huayan_e05_lpro
+controller:
+  ip: 192.0.2.10          # TEST-NET 占位地址，真机改为现场控制器地址
+  port: 10003
+  box_id: 0
+  rbt_id: 0
+frames:
+  tcp_name: TCP
+  ucs_name: Base
+sdk:
+  # 指向包含 CPS.py 的目录（厂商 CPS/HRIF SDK），也可用 HUAYAN_SDK_PATH
+  path: ""
+joints:
+  names: [joint1, joint2, joint3, joint4, joint5, joint6]
+  limits_deg:
+    - [-360.0, 360.0]
+    - [-135.0, 135.0]
+    - [-153.0, 153.0]
+    - [-360.0, 360.0]
+    - [-180.0, 180.0]
+    - [-360.0, 360.0]
+  max_speed_deg_s: [180.0, 180.0, 180.0, 180.0, 200.0, 200.0]
+  home_deg: [109.471, -42.646, 57.908, -116.481, -94.047, 143.372]
+  # 现场安全扫掠半幅（度），必须由现场负责人确认后再改大
+  safe_sweep_half_range_deg: 5.0
+motion:
+  speed_deg_s: 10.0
+  acc_deg_s2: 30.0
+  timeout_s: 60.0
+logging:
+  dir: validation_output
