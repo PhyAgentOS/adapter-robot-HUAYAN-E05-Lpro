@@ -1,0 +1,31 @@
+# Dora 1.x test dataflow (fake driver, no hardware).
+#   PATH=~/.dsh/forge/support/dora1-venv/bin:$PATH HUAYAN_FAKE=1 dora1 run examples/02_dora_tests/dataflow.yaml --stop-after 12
+nodes:
+  - id: robot_state_publisher
+    path: ./node_python.sh
+    args: huayan_state_node.py
+    env:
+      HUAYAN_FAKE: "1"
+    inputs:
+      tick: dora/timer/millis/200
+      action: test_action_source/action
+    outputs: [proprio_state, action_result]
+
+  - id: test_action_source
+    path: ./node_python.sh
+    args: action_source_node.py
+    inputs:
+      tick: dora/timer/millis/2500
+    outputs: [action]
+
+  - id: state_print
+    path: ./node_python.sh
+    args: state_print.py
+    inputs:
+      proprio_state: robot_state_publisher/proprio_state
+
+  - id: action_print
+    path: ./node_python.sh
+    args: action_print.py
+    inputs:
+      action_result: robot_state_publisher/action_result

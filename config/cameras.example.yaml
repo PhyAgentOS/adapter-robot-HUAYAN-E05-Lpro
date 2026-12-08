@@ -1,0 +1,22 @@
+# 相机配置模板 — 真机序列号不入库。
+# 本现场（E05-Lpro）只有 1 台顶部 Orbbec Femto Bolt，没有左右腕部相机。
+# 其他现场若加腕部相机，取消下面 wrist_* 的注释并填写实际序列号。
+cameras:
+  top:
+    type: orbbec
+    serial: "SERIAL_PLACEHOLDER"
+    width: 1280
+    height: 720
+    fps: 30
+  # wrist_left:
+  #   type: orbbec
+  #   serial: "SERIAL_PLACEHOLDER"
+  #   width: 640
+  #   height: 480
+  #   fps: 15
+  # wrist_right:
+  #   type: orbbec
+  #   serial: "SERIAL_PLACEHOLDER"
+  #   width: 640
+  #   height: 480
+  #   fps: 15

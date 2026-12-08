@@ -1,0 +1,35 @@
+mujoco: DEBUG    building node
+state_print: DEBUG    building node
+test_action_source: DEBUG    building node
+11:28:04 DEBUG  mujoco: daemon::spawner spawning node
+11:28:04 DEBUG  state_print: daemon::spawner spawning node
+11:28:04 DEBUG  test_action_source: daemon::spawner spawning node
+
+11:28:04 INFO   [dora]: dora daemon finished building nodes, spawning...
+
+11:28:04 INFO   mujoco: spawner spawning `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/03_workflows/sim_basic_motion/../../02_dora_tests/node_python.sh` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/03_workflows/sim_basic_motion`
+11:28:04 DEBUG  mujoco: spawner spawned node with pid 55
+11:28:04 INFO   state_print: spawner spawning `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/03_workflows/sim_basic_motion/../../02_dora_tests/node_python.sh` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/03_workflows/sim_basic_motion`
+11:28:04 DEBUG  state_print: spawner spawned node with pid 56
+11:28:04 INFO   test_action_source: spawner spawning `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/03_workflows/sim_basic_motion/../../02_dora_tests/node_python.sh` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/03_workflows/sim_basic_motion`
+11:28:04 DEBUG  test_action_source: spawner spawned node with pid 57
+11:28:04 INFO   test_action_source: daemon node is ready
+11:28:04 INFO   mujoco: daemon node is ready
+11:28:05 INFO   state_print: daemon node is ready
+11:28:05 INFO   [dora]: daemon all nodes are ready, starting dataflow
+11:28:05 stdout state_print: frame 1: [1.9120089639214166, -0.7454023231038649, 1.0177046704646495, -1.9612734651698802, -1.5257755568084752, 2.630084069457183]
+11:28:05 stdout state_print: frame 2: [1.9109398342629678, -0.753089630341071, 1.0198500558225405, -1.8635942999966244, -1.4450510135157066, 1.6684563284855944]
+11:28:05 stdout state_print: frame 3: [1.9053259119491528, -0.7635155414104086, 1.020414726364259, -1.787933316226307, -1.4285304978709419, 2.889832163548708]
+2026-12-08T03:28:46.634449Z  INFO dora_daemon: stop-after timeout reached (42s) -> stopping dataflow
+2026-12-08T03:28:46.634512Z  INFO run_inner: dora_daemon: stopping after 42s as requested health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a253b1-b418-7bb0-87ca-177509641df6 }
+11:28:46 stdout test_action_source: sweep_action_node: sent 21 actions (planned 19)
+11:28:46 stdout state_print: state_print: received 2074 frames
+11:28:46 stdout mujoco: mujoco_node: 2075 ticks, qpos=[np.float64(1.9107), np.float64(-0.8594), np.float64(1.0517), np.float64(-2.7345), np.float64(-2.1028), np.float64(2.3217)]
+11:28:46 DEBUG  state_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+11:28:46 INFO   state_print: daemon state_print finished successfully
+11:28:46 DEBUG  test_action_source: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+11:28:46 INFO   test_action_source: daemon test_action_source finished successfully
+11:28:46 DEBUG  mujoco: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+11:28:46 INFO   mujoco: daemon mujoco finished successfully
+11:28:46 INFO   [dora]: daemon dataflow finished on machine `01a253b1-b418-7bb0-87ca-177509641df6`
+2026-12-08T03:28:46.677484Z  INFO run_inner: dora_daemon: exiting daemon because all required dataflows are finished health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a253b1-b418-7bb0-87ca-177509641df6 }

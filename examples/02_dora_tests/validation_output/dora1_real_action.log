@@ -1,0 +1,48 @@
+action_print: DEBUG    building node
+robot_state_publisher: DEBUG    building node
+state_print: DEBUG    building node
+test_action_source: DEBUG    building node
+18:05:58 DEBUG  action_print: daemon::spawner spawning node
+18:05:58 DEBUG  robot_state_publisher: daemon::spawner spawning node
+18:05:58 DEBUG  state_print: daemon::spawner spawning node
+18:05:58 DEBUG  test_action_source: daemon::spawner spawning node
+
+18:05:58 INFO   [dora]: dora daemon finished building nodes, spawning...
+
+18:05:58 INFO   action_print: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:05:58 DEBUG  action_print: spawner spawned node with pid 54
+18:05:58 INFO   robot_state_publisher: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:05:58 DEBUG  robot_state_publisher: spawner spawned node with pid 55
+18:05:58 INFO   state_print: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:05:58 DEBUG  state_print: spawner spawned node with pid 56
+18:05:58 INFO   test_action_source: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:05:58 DEBUG  test_action_source: spawner spawned node with pid 57
+18:05:58 INFO   test_action_source: daemon node is ready
+18:05:59 INFO   robot_state_publisher: daemon node is ready
+18:05:59 INFO   action_print: daemon node is ready
+18:05:59 INFO   state_print: daemon node is ready
+18:05:59 INFO   [dora]: daemon all nodes are ready, starting dataflow
+18:05:59 stdout state_print: frame 1: [1.9106293854507126, -0.7443131128055018, 1.0106678099523563, -2.032994419308035, -1.641429801623107, 2.5023134551693103]
+18:05:59 stdout state_print: frame 2: [1.9106293854507126, -0.7443131128055018, 1.0106678099523563, -2.032994419308035, -1.641429801623107, 2.5023134551693103]
+18:05:59 stdout action_print: action_result 1: {"ok": true, "action": 1, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.482, -94.047, 143.372]}
+18:05:59 stdout state_print: frame 3: [1.9106293854507126, -0.7443131128055018, 1.0106678099523563, -2.032994419308035, -1.641429801623107, 2.5023134551693103]
+18:06:02 stdout action_print: action_result 2: {"ok": true, "action": 2, "target_deg": [110.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [110.465, -42.646, 57.907, -116.482, -94.047, 143.372]}
+18:06:04 stdout action_print: action_result 3: {"ok": true, "action": 3, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.478, -42.646, 57.907, -116.482, -94.047, 143.372]}
+18:06:07 stdout action_print: action_result 4: {"ok": true, "action": 4, "target_deg": [108.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [108.456, -42.646, 57.907, -116.482, -94.047, 143.372]}
+18:06:09 stdout action_print: action_result 5: {"ok": true, "action": 5, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.484, -42.646, 57.907, -116.482, -94.047, 143.372]}
+18:06:12 stdout action_print: action_result 6: {"ok": true, "action": 6, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.472, -42.646, 57.907, -116.482, -94.047, 143.372]}
+2026-12-07T10:06:12.884907Z  INFO dora_daemon: stop-after timeout reached (14s) -> stopping dataflow
+2026-12-07T10:06:12.884956Z  INFO run_inner: dora_daemon: stopping after 14s as requested health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a24ff7-a2e3-7eb2-970e-a7f0866e3935 }
+18:06:12 stdout robot_state_publisher: huayan_state_node: sent 68 state frames, executed 6 actions (fake=False)
+18:06:12 stdout state_print: state_print: received 68 frames
+18:06:12 stdout test_action_source: action_source_node: sent 6 actions
+18:06:12 DEBUG  action_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:06:12 INFO   action_print: daemon action_print finished successfully
+18:06:12 DEBUG  state_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:06:12 INFO   state_print: daemon state_print finished successfully
+18:06:12 DEBUG  test_action_source: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:06:12 INFO   test_action_source: daemon test_action_source finished successfully
+18:06:12 DEBUG  robot_state_publisher: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:06:12 INFO   robot_state_publisher: daemon robot_state_publisher finished successfully
+18:06:12 INFO   [dora]: daemon dataflow finished on machine `01a24ff7-a2e3-7eb2-970e-a7f0866e3935`
+2026-12-07T10:06:12.942838Z  INFO run_inner: dora_daemon: exiting daemon because all required dataflows are finished health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a24ff7-a2e3-7eb2-970e-a7f0866e3935 }

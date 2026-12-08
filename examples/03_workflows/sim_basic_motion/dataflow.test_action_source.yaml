@@ -1,0 +1,19 @@
+# Forge 2 skeleton for the simulated sweep — NOT validated. See README.md.
+nodes:
+  - id: test_action_source
+    path: python
+    args: [examples/03_workflows/sim_basic_motion/test_action_source.py]
+    outputs: [action]
+
+  - id: task_robot
+    path: python
+    args: [-m, robots_huayan_e05_lpro.dora_state]   # TODO
+    inputs:
+      action: test_action_source/action
+    outputs: [proprio_state]
+
+  - id: mujoco
+    path: python
+    args: [-m, robots_huayan_e05_lpro.dora_sim]     # TODO
+    inputs:
+      action: task_robot/proprio_state

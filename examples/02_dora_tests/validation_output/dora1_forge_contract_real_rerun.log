@@ -1,0 +1,62 @@
+command_source: DEBUG    building node
+robot: DEBUG    building node
+state_print: DEBUG    building node
+11:22:47 DEBUG  command_source: daemon::spawner spawning node
+11:22:47 DEBUG  robot: daemon::spawner spawning node
+11:22:47 DEBUG  state_print: daemon::spawner spawning node
+
+11:22:47 INFO   [dora]: dora daemon finished building nodes, spawning...
+
+11:22:47 INFO   command_source: spawner spawning `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal/../node_python.sh` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal`
+11:22:47 DEBUG  command_source: spawner spawned node with pid 54
+11:22:47 INFO   robot: spawner spawning `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal/../node_python.sh` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal`
+11:22:47 DEBUG  robot: spawner spawned node with pid 55
+11:22:47 INFO   state_print: spawner spawning `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal/../node_python.sh` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal`
+11:22:47 DEBUG  state_print: spawner spawned node with pid 56
+11:22:47 INFO   command_source: daemon node is ready
+11:22:47 INFO   robot: daemon node is ready
+11:22:47 INFO   state_print: daemon node is ready
+11:22:47 INFO   [dora]: daemon all nodes are ready, starting dataflow
+11:22:47 stdout state_print: joint_state 1: [1.9107, -0.7445, 1.0109, -2.033, -1.6414, 2.5023]
+11:22:47 stdout state_print: joint_state 2: [1.9107, -0.7445, 1.0109, -2.033, -1.6414, 2.5023]
+11:22:47 stdout state_print: joint_state 3: [1.9107, -0.7445, 1.0109, -2.033, -1.6414, 2.5023]
+11:22:50 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:50 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:50 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:50 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:50 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:50 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:50 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:50 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:50 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:52 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:52 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:52 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:52 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:52 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:52 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:52 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:52 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:52 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:54 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:54 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:54 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:54 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:54 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:54 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:54 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:54 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+11:22:54 WARN   robot: dora_node_api::event_stream::scheduler Discarding event for input `tick` due to queue size limit
+2026-12-08T03:22:55.101225Z  INFO dora_daemon: stop-after timeout reached (8s) -> stopping dataflow
+2026-12-08T03:22:55.101264Z  INFO run_inner: dora_daemon: stopping after 8s as requested health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a253ac-dbbc-73b2-a123-c8b033a2c6a3 }
+11:22:55 stdout state_print: state_print: received 338 joint_state frames
+11:22:55 stdout robot: huayan_e05_lpro node: 338 joint_state frames, 4 commands (fake=False)
+11:22:55 stdout command_source: command_source: sent 4 commands
+11:22:55 DEBUG  command_source: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+11:22:55 INFO   command_source: daemon command_source finished successfully
+11:22:55 DEBUG  state_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+11:22:55 INFO   state_print: daemon state_print finished successfully
+11:22:55 DEBUG  robot: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+11:22:55 INFO   robot: daemon robot finished successfully
+11:22:55 INFO   [dora]: daemon dataflow finished on machine `01a253ac-dbbc-73b2-a123-c8b033a2c6a3`
+2026-12-08T03:22:55.142778Z  INFO run_inner: dora_daemon: exiting daemon because all required dataflows are finished health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a253ac-dbbc-73b2-a123-c8b033a2c6a3 }

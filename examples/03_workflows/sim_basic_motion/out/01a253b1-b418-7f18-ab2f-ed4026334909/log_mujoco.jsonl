@@ -1,0 +1,1 @@
+{"ts":"2026-12-08T03:28:46.635Z","level":"stdout","node":"mujoco","stream":"stdout","msg":"mujoco_node: 2075 ticks, qpos=[np.float64(1.9107), np.float64(-0.8594), np.float64(1.0517), np.float64(-2.7345), np.float64(-2.1028), np.float64(2.3217)]","target":null,"fields":null}

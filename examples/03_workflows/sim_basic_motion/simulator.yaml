@@ -1,0 +1,7 @@
+# Simulator parameters for the E05-Lpro MJCF (fill after urdf_to_mjcf.py succeeds).
+model: assets/mjcf/huayan_e05_lpro.xml
+scene: assets/mjcf/scene.xml
+timestep_s: 0.002
+gravity: [0.0, 0.0, -9.81]
+home_deg: [109.471, -42.646, 57.908, -116.481, -94.047, 143.372]
+safe_sweep_half_range_deg: 5.0

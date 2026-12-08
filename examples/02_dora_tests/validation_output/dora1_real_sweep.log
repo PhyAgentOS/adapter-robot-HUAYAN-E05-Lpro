@@ -1,0 +1,65 @@
+action_print: DEBUG    building node
+robot_state_publisher: DEBUG    building node
+state_print: DEBUG    building node
+test_action_source: DEBUG    building node
+18:08:38 DEBUG  action_print: daemon::spawner spawning node
+18:08:38 DEBUG  robot_state_publisher: daemon::spawner spawning node
+18:08:38 DEBUG  state_print: daemon::spawner spawning node
+18:08:38 DEBUG  test_action_source: daemon::spawner spawning node
+
+18:08:38 INFO   [dora]: dora daemon finished building nodes, spawning...
+
+18:08:38 INFO   action_print: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:08:38 DEBUG  action_print: spawner spawned node with pid 152149
+18:08:38 INFO   robot_state_publisher: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:08:38 DEBUG  robot_state_publisher: spawner spawned node with pid 152150
+18:08:38 INFO   state_print: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:08:38 DEBUG  state_print: spawner spawned node with pid 152151
+18:08:38 INFO   test_action_source: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:08:38 DEBUG  test_action_source: spawner spawned node with pid 152152
+18:08:38 INFO   test_action_source: daemon node is ready
+18:08:38 INFO   robot_state_publisher: daemon node is ready
+18:08:39 INFO   action_print: daemon node is ready
+18:08:39 INFO   state_print: daemon node is ready
+18:08:39 INFO   [dora]: daemon all nodes are ready, starting dataflow
+18:08:39 stdout state_print: frame 1: [1.9106293854507126, -0.7443131128055018, 1.0106678099523563, -2.032994419308035, -1.641429801623107, 2.5023134551693103]
+18:08:40 stdout state_print: frame 2: [1.823362922850996, -0.7443131128055018, 1.0106678099523563, -2.032994419308035, -1.641429801623107, 2.5023134551693103]
+18:08:40 stdout state_print: frame 3: [1.823345469558476, -0.7443131128055018, 1.0106678099523563, -2.032994419308035, -1.641429801623107, 2.5023134551693103]
+18:08:40 stdout action_print: action_result 1: {"ok": true, "action": 1, "target_deg": [104.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [104.472, -42.646, 57.907, -116.482, -94.047, 143.372]}
+18:08:42 stdout action_print: action_result 2: {"ok": true, "action": 2, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.478, -42.646, 57.907, -116.482, -94.047, 143.372]}
+18:08:44 stdout action_print: action_result 3: {"ok": true, "action": 3, "target_deg": [114.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [114.479, -42.646, 57.907, -116.482, -94.047, 143.372]}
+18:08:46 stdout action_print: action_result 4: {"ok": true, "action": 4, "target_deg": [109.471, -47.64600000000001, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.472, -47.647, 57.908, -116.482, -94.047, 143.372]}
+18:08:48 stdout action_print: action_result 5: {"ok": true, "action": 5, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.472, -42.639, 57.907, -116.482, -94.047, 143.372]}
+18:08:50 stdout action_print: action_result 6: {"ok": true, "action": 6, "target_deg": [109.471, -37.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -37.64, 57.907, -116.482, -94.047, 143.372]}
+18:08:52 stdout action_print: action_result 7: {"ok": true, "action": 7, "target_deg": [109.471, -42.646, 52.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.65, 52.912, -116.482, -94.047, 143.372]}
+18:08:54 stdout action_print: action_result 8: {"ok": true, "action": 8, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.647, 57.91, -116.482, -94.047, 143.372]}
+18:08:56 stdout action_print: action_result 9: {"ok": true, "action": 9, "target_deg": [109.471, -42.646, 62.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 62.911, -116.482, -94.047, 143.372]}
+18:08:58 stdout action_print: action_result 10: {"ok": true, "action": 10, "target_deg": [109.471, -42.646, 57.908, -121.48099999999998, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.911, -121.48, -94.047, 143.372]}
+18:09:00 stdout action_print: action_result 11: {"ok": true, "action": 11, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.908, -116.477, -94.047, 143.372]}
+18:09:02 stdout action_print: action_result 12: {"ok": true, "action": 12, "target_deg": [109.471, -42.646, 57.908, -111.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -111.48, -94.047, 143.372]}
+18:09:04 stdout action_print: action_result 13: {"ok": true, "action": 13, "target_deg": [109.471, -42.646, 57.908, -116.481, -99.04700000000001, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.477, -99.044, 143.372]}
+18:09:06 stdout action_print: action_result 14: {"ok": true, "action": 14, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -94.065, 143.372]}
+18:09:08 stdout action_print: action_result 15: {"ok": true, "action": 15, "target_deg": [109.471, -42.646, 57.908, -116.481, -89.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -89.059, 143.372]}
+18:09:10 stdout action_print: action_result 16: {"ok": true, "action": 16, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 138.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -94.031, 138.387]}
+18:09:12 stdout action_print: action_result 17: {"ok": true, "action": 17, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -94.047, 143.352]}
+18:09:14 stdout action_print: action_result 18: {"ok": true, "action": 18, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 148.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -94.047, 148.358]}
+18:09:16 stdout action_print: action_result 19: {"ok": true, "action": 19, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -94.047, 143.392]}
+18:09:17 stdout action_print: action_result 20: {"ok": true, "action": 20, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -94.047, 143.372]}
+18:09:19 stdout action_print: action_result 21: {"ok": true, "action": 21, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -94.047, 143.372]}
+18:09:21 stdout action_print: action_result 22: {"ok": true, "action": 22, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -94.047, 143.372]}
+18:09:23 stdout action_print: action_result 23: {"ok": true, "action": 23, "target_deg": [109.471, -42.646, 57.908, -116.481, -94.047, 143.372], "after_deg": [109.471, -42.646, 57.907, -116.481, -94.047, 143.372]}
+2026-12-07T10:09:23.745528Z  INFO dora_daemon: stop-after timeout reached (45s) -> stopping dataflow
+2026-12-07T10:09:23.745611Z  INFO run_inner: dora_daemon: stopping after 45s as requested health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a24ffa-1357-7fc2-9dba-1570338f582a }
+18:09:23 stdout test_action_source: sweep_action_node: sent 23 actions (planned 19)
+18:09:23 stdout robot_state_publisher: huayan_state_node: sent 223 state frames, executed 23 actions (fake=False)
+18:09:23 stdout state_print: state_print: received 223 frames
+18:09:23 DEBUG  action_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:09:23 INFO   action_print: daemon action_print finished successfully
+18:09:23 DEBUG  state_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:09:23 INFO   state_print: daemon state_print finished successfully
+18:09:23 DEBUG  robot_state_publisher: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:09:23 INFO   robot_state_publisher: daemon robot_state_publisher finished successfully
+18:09:23 DEBUG  test_action_source: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:09:23 INFO   test_action_source: daemon test_action_source finished successfully
+18:09:23 INFO   [dora]: daemon dataflow finished on machine `01a24ffa-1357-7fc2-9dba-1570338f582a`
+2026-12-07T10:09:23.802053Z  INFO run_inner: dora_daemon: exiting daemon because all required dataflows are finished health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a24ffa-1357-7fc2-9dba-1570338f582a }

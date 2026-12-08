@@ -1,0 +1,50 @@
+command_source: DEBUG    building node
+robot: DEBUG    building node
+state_print: DEBUG    building node
+11:16:20 DEBUG  command_source: daemon::spawner spawning node
+11:16:20 DEBUG  robot: daemon::spawner spawning node
+11:16:20 DEBUG  state_print: daemon::spawner spawning node
+
+11:16:20 INFO   [dora]: dora daemon finished building nodes, spawning...
+
+11:16:20 INFO   command_source: spawner spawning `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal/../node_python.sh` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal`
+11:16:20 DEBUG  command_source: spawner spawned node with pid 54
+11:16:20 INFO   robot: spawner spawning `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal/../node_python.sh` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal`
+11:16:20 DEBUG  robot: spawner spawned node with pid 55
+11:16:20 INFO   state_print: spawner spawning `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal/../node_python.sh` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests/hardware_minimal`
+11:16:20 DEBUG  state_print: spawner spawned node with pid 56
+11:16:21 INFO   command_source: daemon node is ready
+11:16:21 INFO   state_print: daemon node is ready
+11:16:26 stdout robot: 发生异常: 接收数据超时
+11:16:26 stdout robot: 发生异常: [Errno 9] Bad file descriptor
+11:16:26 stdout robot: 发生异常: [Errno 9] Bad file descriptor
+11:16:26 INFO   robot: daemon node is ready
+11:16:26 INFO   [dora]: daemon all nodes are ready, starting dataflow
+11:16:26 stdout robot: 发生异常: 'NoneType' object has no attribute 'send'
+11:16:26 stdout robot: {
+11:16:26 stdout robot:   "ok": false,
+11:16:26 stdout robot:   "error": "DriverError: HRIF_ReadActPos failed (ret=39503, len=0)"
+11:16:26 stdout robot: }
+11:16:26 stdout state_print: state_print: received 0 joint_state frames
+2026-12-08T03:16:26.112363Z ERROR node_failure: dora_daemon::spawn::prepared: node exited with error: ExitCode(2) node_id=robot dataflow_id=01a253a6-f6d5-7484-acee-b945468ba8b5
+11:16:26 DEBUG  robot: daemon handling node stop with exit status ExitCode(2) (restart: false, restart_count: 0)
+11:16:26 ERROR  robot: daemon exited with code 2
+11:16:26 DEBUG  state_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+11:16:26 INFO   state_print: daemon state_print finished successfully
+2026-12-08T03:16:28.823872Z  INFO dora_daemon: stop-after timeout reached (8s) -> stopping dataflow
+2026-12-08T03:16:28.823940Z  INFO run_inner: dora_daemon: stopping after 8s as requested health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a253a6-f6d5-7a73-bf24-87e60b03b3a3 }
+11:16:28 stdout command_source: command_source: sent 2 commands
+11:16:28 DEBUG  command_source: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+11:16:28 INFO   command_source: daemon command_source finished successfully
+11:16:28 INFO   [dora]: daemon dataflow finished on machine `01a253a6-f6d5-7a73-bf24-87e60b03b3a3`
+2026-12-08T03:16:28.865943Z  INFO run_inner: dora_daemon: exiting daemon because all required dataflows are finished health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a253a6-f6d5-7a73-bf24-87e60b03b3a3 }
+
+
+[ERROR]
+Dataflow failed:
+
+Node `robot` failed: exited with code 2
+
+
+Location:
+    binaries/cli/src/common.rs:55:17

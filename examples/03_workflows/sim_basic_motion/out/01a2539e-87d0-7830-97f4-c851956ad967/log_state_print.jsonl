@@ -1,0 +1,15 @@
+{"ts":"2026-12-08T03:07:08.649Z","level":"stdout","node":"state_print","stream":"stderr","msg":"Traceback (most recent call last):","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"  File \"/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/03_workflows/sim_basic_motion/../../02_dora_tests/state_print.py\", line 28, in <module>","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"    raise SystemExit(main())","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"                     ~~~~^^","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"  File \"/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/03_workflows/sim_basic_motion/../../02_dora_tests/state_print.py\", line 11, in main","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"    node = Node()","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"RuntimeError: Could not initiate node from environment variable. For dynamic node, please add a node id in the initialization function.","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"Caused by:","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"   0: internal error","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"   1: failed to init event stream","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"   2: subscribe failed: Node mujoco exited before initializing dora. For more information, run `dora logs 01a2539e-87d0-7830-97f4-c851956ad967 --node mujoco`.","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"Location:","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.652Z","level":"stdout","node":"state_print","stream":"stderr","msg":"    apis/python/node/src/lib.rs:192:39","target":null,"fields":null}

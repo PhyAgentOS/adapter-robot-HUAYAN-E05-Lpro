@@ -1,0 +1,82 @@
+action_print: DEBUG    building node
+robot_state_publisher: DEBUG    building node
+state_print: DEBUG    building node
+trajectory_source: DEBUG    building node
+18:13:26 DEBUG  action_print: daemon::spawner spawning node
+18:13:26 DEBUG  robot_state_publisher: daemon::spawner spawning node
+18:13:26 DEBUG  state_print: daemon::spawner spawning node
+18:13:26 DEBUG  trajectory_source: daemon::spawner spawning node
+
+18:13:26 INFO   [dora]: dora daemon finished building nodes, spawning...
+
+18:13:26 INFO   action_print: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:13:26 DEBUG  action_print: spawner spawned node with pid 156515
+18:13:26 INFO   robot_state_publisher: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:13:26 DEBUG  robot_state_publisher: spawner spawned node with pid 156516
+18:13:26 INFO   state_print: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:13:26 DEBUG  state_print: spawner spawned node with pid 156517
+18:13:26 INFO   trajectory_source: spawner spawning `/home/tuoyuan/.dsh/forge/support/dora1-venv/bin/python` in `/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/02_dora_tests`
+18:13:26 DEBUG  trajectory_source: spawner spawned node with pid 156518
+18:13:26 INFO   robot_state_publisher: daemon node is ready
+18:13:27 INFO   action_print: daemon node is ready
+18:13:27 INFO   state_print: daemon node is ready
+18:13:27 INFO   trajectory_source: daemon node is ready
+18:13:27 INFO   [dora]: daemon all nodes are ready, starting dataflow
+18:13:27 stdout state_print: frame 1: [1.9106293854507126, -0.7442956595129819, 1.0106678099523563, -2.032976966015515, -1.641429801623107, 2.5023134551693103]
+18:13:27 stdout state_print: frame 2: [1.9106293854507126, -0.743946593662583, 1.0095158926460401, -2.032907152845435, -1.642127933323905, 2.503831891618545]
+18:13:27 stdout state_print: frame 3: [1.9106293854507126, -0.743946593662583, 1.0095158926460401, -2.032907152845435, -1.642127933323905, 2.503831891618545]
+18:13:27 stdout action_print: action_result 1: {"ok": true, "step": 1, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.828, 680.595, 398.459, 116.977, 20.696, -50.741]}
+18:13:28 stdout action_print: action_result 2: {"ok": true, "step": 2, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.826, 680.591, 399.39, 116.974, 20.691, -50.74]}
+18:13:28 stdout action_print: action_result 3: {"ok": true, "step": 3, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.831, 680.609, 400.29, 116.975, 20.688, -50.742]}
+18:13:29 stdout action_print: action_result 4: {"ok": true, "step": 4, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.839, 680.636, 401.173, 116.978, 20.691, -50.743]}
+18:13:29 stdout action_print: action_result 5: {"ok": true, "step": 5, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.845, 680.655, 402.132, 116.979, 20.69, -50.745]}
+18:13:30 stdout action_print: action_result 6: {"ok": true, "step": 6, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.844, 680.658, 403.07, 116.979, 20.687, -50.745]}
+18:13:30 stdout action_print: action_result 7: {"ok": true, "step": 7, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.844, 680.661, 403.979, 116.978, 20.683, -50.746]}
+18:13:30 stdout action_print: action_result 8: {"ok": true, "step": 8, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.839, 680.653, 404.929, 116.978, 20.679, -50.746]}
+18:13:31 stdout action_print: action_result 9: {"ok": true, "step": 9, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.84, 680.659, 405.852, 116.98, 20.68, -50.747]}
+18:13:31 stdout action_print: action_result 10: {"ok": true, "step": 10, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.837, 680.655, 406.789, 116.979, 20.676, -50.75]}
+18:13:32 stdout action_print: action_result 11: {"ok": true, "step": 11, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.834, 680.652, 407.719, 116.979, 20.672, -50.75]}
+18:13:32 stdout action_print: action_result 12: {"ok": true, "step": 12, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.836, 680.669, 408.596, 116.98, 20.671, -50.752]}
+18:13:33 stdout action_print: action_result 13: {"ok": true, "step": 13, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.832, 680.669, 409.542, 116.98, 20.667, -50.755]}
+18:13:33 stdout action_print: action_result 14: {"ok": true, "step": 14, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.833, 680.678, 410.506, 116.981, 20.667, -50.755]}
+18:13:33 stdout action_print: action_result 15: {"ok": true, "step": 15, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.839, 680.703, 411.4, 116.984, 20.671, -50.756]}
+18:13:34 stdout action_print: action_result 16: {"ok": true, "step": 16, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.847, 680.727, 412.364, 116.986, 20.672, -50.759]}
+18:13:34 stdout action_print: action_result 17: {"ok": true, "step": 17, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.848, 680.728, 413.274, 116.984, 20.666, -50.759]}
+18:13:35 stdout action_print: action_result 18: {"ok": true, "step": 18, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.848, 680.729, 414.174, 116.983, 20.66, -50.76]}
+18:13:35 stdout action_print: action_result 19: {"ok": true, "step": 19, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.847, 680.727, 415.111, 116.982, 20.657, -50.76]}
+18:13:36 stdout action_print: action_result 20: {"ok": true, "step": 20, "delta_mm_deg": [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.852, 680.741, 415.995, 116.982, 20.653, -50.763]}
+18:13:36 stdout action_print: action_result 21: {"ok": true, "step": 21, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.839, 680.691, 415.323, 116.986, 20.676, -50.761]}
+18:13:37 stdout action_print: action_result 22: {"ok": true, "step": 22, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.827, 680.658, 414.49, 116.988, 20.685, -50.757]}
+18:13:37 stdout action_print: action_result 23: {"ok": true, "step": 23, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.822, 680.643, 413.613, 116.989, 20.69, -50.757]}
+18:13:37 stdout action_print: action_result 24: {"ok": true, "step": 24, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.823, 680.644, 412.696, 116.992, 20.697, -50.757]}
+18:13:38 stdout action_print: action_result 25: {"ok": true, "step": 25, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.813, 680.616, 411.791, 116.991, 20.698, -50.755]}
+18:13:38 stdout action_print: action_result 26: {"ok": true, "step": 26, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.808, 680.598, 410.853, 116.99, 20.699, -50.755]}
+18:13:39 stdout action_print: action_result 27: {"ok": true, "step": 27, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.807, 680.594, 409.9, 116.99, 20.7, -50.755]}
+18:13:39 stdout action_print: action_result 28: {"ok": true, "step": 28, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.809, 680.6, 408.965, 116.992, 20.706, -50.755]}
+18:13:40 stdout action_print: action_result 29: {"ok": true, "step": 29, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.804, 680.583, 408.084, 116.99, 20.706, -50.753]}
+18:13:40 stdout action_print: action_result 30: {"ok": true, "step": 30, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.804, 680.582, 407.174, 116.991, 20.713, -50.75]}
+18:13:41 stdout action_print: action_result 31: {"ok": true, "step": 31, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.805, 680.584, 406.245, 116.993, 20.717, -50.75]}
+18:13:41 stdout action_print: action_result 32: {"ok": true, "step": 32, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.802, 680.574, 405.358, 116.992, 20.718, -50.748]}
+18:13:41 stdout action_print: action_result 33: {"ok": true, "step": 33, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.801, 680.569, 404.438, 116.991, 20.718, -50.746]}
+18:13:42 stdout action_print: action_result 34: {"ok": true, "step": 34, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.808, 680.584, 403.456, 116.992, 20.724, -50.746]}
+18:13:42 stdout action_print: action_result 35: {"ok": true, "step": 35, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.802, 680.562, 402.543, 116.989, 20.72, -50.745]}
+18:13:43 stdout action_print: action_result 36: {"ok": true, "step": 36, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.796, 680.544, 401.598, 116.988, 20.722, -50.743]}
+18:13:43 stdout action_print: action_result 37: {"ok": true, "step": 37, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.798, 680.546, 400.637, 116.988, 20.723, -50.743]}
+18:13:44 stdout action_print: action_result 38: {"ok": true, "step": 38, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.792, 680.526, 399.755, 116.986, 20.722, -50.742]}
+18:13:44 stdout action_print: action_result 39: {"ok": true, "step": 39, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.791, 680.521, 398.851, 116.987, 20.728, -50.738]}
+18:13:44 stdout action_print: action_result 40: {"ok": true, "step": 40, "delta_mm_deg": [0.0, 0.0, -1.0, 0.0, 0.0, 0.0], "tcp_after_mm_deg": [-388.795, 680.528, 397.925, 116.989, 20.733, -50.739]}
+2026-12-07T10:13:51.840667Z  INFO dora_daemon: stop-after timeout reached (25s) -> stopping dataflow
+2026-12-07T10:13:51.840697Z  INFO run_inner: dora_daemon: stopping after 25s as requested health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a24ffe-78b6-7431-8bcc-5df2711dfedc }
+18:13:51 stdout robot_state_publisher: huayan_state_node: sent 122 state frames, executed 0 actions, 40 trajectory steps (fake=False)
+18:13:51 stdout trajectory_source: trajectory_source_node: sent 40 steps
+18:13:51 stdout state_print: state_print: received 122 frames
+18:13:51 DEBUG  trajectory_source: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:13:51 INFO   trajectory_source: daemon trajectory_source finished successfully
+18:13:51 DEBUG  action_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:13:51 INFO   action_print: daemon action_print finished successfully
+18:13:51 DEBUG  robot_state_publisher: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:13:51 INFO   robot_state_publisher: daemon robot_state_publisher finished successfully
+18:13:51 DEBUG  state_print: daemon handling node stop with exit status Success (restart: false, restart_count: 0)
+18:13:51 INFO   state_print: daemon state_print finished successfully
+18:13:51 INFO   [dora]: daemon dataflow finished on machine `01a24ffe-78b6-7431-8bcc-5df2711dfedc`
+2026-12-07T10:13:51.888830Z  INFO run_inner: dora_daemon: exiting daemon because all required dataflows are finished health_check_interval_duration=None self.daemon_id=DaemonId { machine_id: None, uuid: 01a24ffe-78b6-7431-8bcc-5df2711dfedc }

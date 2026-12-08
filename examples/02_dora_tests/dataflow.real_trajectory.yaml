@@ -1,0 +1,32 @@
+# Dora 1.x real continuous-trajectory dataflow: 20 x +1 mm + 20 x -1 mm Base Z steps.
+#   PATH=~/.dsh/forge/support/dora1-venv/bin:$PATH \
+#   HUAYAN_SDK_PATH=/path/to/HuayanRobot HUAYAN_IP=192.168.156.2 \
+#     dora1 run examples/02_dora_tests/dataflow.real_trajectory.yaml --stop-after 12
+nodes:
+  - id: robot_state_publisher
+    path: ./node_python.sh
+    args: huayan_state_node.py
+    inputs:
+      tick: dora/timer/millis/200
+      trajectory: trajectory_source/trajectory
+    outputs: [proprio_state, action_result]
+
+  - id: trajectory_source
+    path: ./node_python.sh
+    args: trajectory_source_node.py
+    inputs:
+      tick: dora/timer/millis/100
+      action_result: robot_state_publisher/action_result
+    outputs: [trajectory]
+
+  - id: state_print
+    path: ./node_python.sh
+    args: state_print.py
+    inputs:
+      proprio_state: robot_state_publisher/proprio_state
+
+  - id: action_print
+    path: ./node_python.sh
+    args: action_print.py
+    inputs:
+      action_result: robot_state_publisher/action_result

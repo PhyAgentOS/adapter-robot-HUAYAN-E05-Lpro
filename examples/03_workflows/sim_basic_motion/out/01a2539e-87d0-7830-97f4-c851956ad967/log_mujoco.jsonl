@@ -1,0 +1,4 @@
+{"ts":"2026-12-08T03:07:08.130Z","level":"stdout","node":"mujoco","stream":"stderr","msg":"Traceback (most recent call last):","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.133Z","level":"stdout","node":"mujoco","stream":"stderr","msg":"  File \"/home/tuoyuan/Documents/deepseek-harness/default-workspace/adapter-robot-HUAYAN-E05-Lpro/examples/03_workflows/sim_basic_motion/mujoco_node.py\", line 10, in <module>","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.133Z","level":"stdout","node":"mujoco","stream":"stderr","msg":"    import mujoco","target":null,"fields":null}
+{"ts":"2026-12-08T03:07:08.133Z","level":"stdout","node":"mujoco","stream":"stderr","msg":"ModuleNotFoundError: No module named 'mujoco'","target":null,"fields":null}

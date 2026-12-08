@@ -1,0 +1,4 @@
+{"ts":"2026-12-08T03:28:05.241Z","level":"stdout","node":"state_print","stream":"stdout","msg":"frame 1: [1.9120089639214166, -0.7454023231038649, 1.0177046704646495, -1.9612734651698802, -1.5257755568084752, 2.630084069457183]","target":null,"fields":null}
+{"ts":"2026-12-08T03:28:05.241Z","level":"stdout","node":"state_print","stream":"stdout","msg":"frame 2: [1.9109398342629678, -0.753089630341071, 1.0198500558225405, -1.8635942999966244, -1.4450510135157066, 1.6684563284855944]","target":null,"fields":null}
+{"ts":"2026-12-08T03:28:05.241Z","level":"stdout","node":"state_print","stream":"stdout","msg":"frame 3: [1.9053259119491528, -0.7635155414104086, 1.020414726364259, -1.787933316226307, -1.4285304978709419, 2.889832163548708]","target":null,"fields":null}
+{"ts":"2026-12-08T03:28:46.634Z","level":"stdout","node":"state_print","stream":"stdout","msg":"state_print: received 2074 frames","target":null,"fields":null}
